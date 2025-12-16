@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:flutter_nhom2/form_dang_nhap.dart';
-import 'package:flutter_nhom2/my_home_place.dart';
-import 'package:flutter_nhom2/danh_sach.dart';
-import 'package:flutter_nhom2/man_hinh_di_dong.dart';
-import 'package:flutter_nhom2/change_colour_app.dart';
-import 'package:flutter_nhom2/counter_app.dart';
-import 'package:flutter_nhom2/form_chi_so_bmi.dart';
-import 'package:flutter_nhom2/form_gui_phan_hoi.dart';
-import 'package:flutter_nhom2/form_dang_ky.dart';
-import 'package:flutter_nhom2/logn_profile.dart';
-import 'package:flutter_nhom2/my_product.dart';
-import 'package:flutter_nhom2/news_main.dart';
+import 'package:flutter_nhom2/BT_7/form_dang_nhap.dart';
+import 'package:flutter_nhom2/BT_1/my_home_place.dart';
+import 'package:flutter_nhom2/BT_2/danh_sach.dart';
+import 'package:flutter_nhom2/BT_3/man_hinh_di_dong.dart';
+import 'package:flutter_nhom2/BT_4/change_colour_app.dart';
+import 'package:flutter_nhom2/BT_5/counter_app.dart';
+import 'package:flutter_nhom2/BT_8/form_chi_so_bmi.dart';
+import 'package:flutter_nhom2/BT_9/form_gui_phan_hoi.dart';
+import 'package:flutter_nhom2/BT_6/form_dang_ky.dart';
+import 'package:flutter_nhom2/BT_12/logn_profile.dart';
+import 'package:flutter_nhom2/BT_10/my_product.dart';
+import 'package:flutter_nhom2/BT_11/news_main.dart';
 
 class HomeMenu extends StatelessWidget {
   const HomeMenu({super.key});

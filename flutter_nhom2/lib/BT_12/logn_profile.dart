@@ -35,7 +35,6 @@ class _LoginProfileState extends State<LoginProfile> {
 
       if (res.statusCode == 200) {
         final data = jsonDecode(res.body);
-        // ✅ Chuyển sang màn hình profile và truyền dữ liệu qua arguments
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(

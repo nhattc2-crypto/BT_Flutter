@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'screens/news_list_screen.dart';
-import 'screens/news_detail_screen.dart';
-import 'model/article.dart';
+import '../screens/news_list_screen.dart';
+import '../screens/news_detail_screen.dart';
+import '../model/article.dart';
 
 void main() {
   runApp(const NewsApp());

@@ -66,31 +66,41 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: 25),
 
             // 🟩 Thông tin chi tiết
-            Card(
-              elevation: 3,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(12),
-              ),
-              child: Padding(
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-                child: Column(
-                  children: [
-                    infoRow(Icons.person, "Tên đăng nhập",
-                        userData['username'] ?? 'Không có'),
-                    const Divider(),
-                    infoRow(Icons.wc, "Giới tính",
-                        userData['gender'] ?? 'Không rõ'),
-                    const Divider(),
-                    infoRow(Icons.email_outlined, "Email",
-                        userData['email'] ?? 'Không có'),
-                    const Divider(),
-                    infoRow(Icons.badge, "Họ tên đầy đủ",
-                        '${userData['firstName'] ?? ''} ${userData['lastName'] ?? ''}'),
-                  ],
-                ),
-              ),
-            ),
+              Card(
+    elevation: 3,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(12),
+    ),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+      child: Column(
+        children: [
+
+          infoRow(Icons.numbers, "User ID",
+              userData['id']?.toString() ?? '—'),
+              const Divider(),
+
+          infoRow(Icons.person, "Username",
+              userData['username'] ?? '—'),
+              const Divider(),
+
+          infoRow(Icons.badge, "Họ tên",
+              "${userData['firstName']} ${userData['lastName']}"),
+          const Divider(),
+
+          infoRow(Icons.wc, "Giới tính",
+              userData['gender'] ?? '—'),
+          const Divider(),
+
+          infoRow(Icons.email, "Email",
+              userData['email'] ?? '—'),
+          const Divider(),
+
+        ],
+      ),
+    ),
+  ),
+
 
             const SizedBox(height: 25),
 
